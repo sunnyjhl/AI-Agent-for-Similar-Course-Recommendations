@@ -1,4 +1,3 @@
-::: {align="center"}
 # 🎓 AI Agent for Similar Course Recommendations
 
 ### 🤖 Personalized Learning • Intelligent Recommendations • Automated Course Discovery
@@ -163,8 +162,8 @@ course is unavailable or fully booked.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 ### 🌱 Learn smarter. Discover better. Keep growing.
 
 **Built as a CDAC PGCP-AC Project**
-:::
+
